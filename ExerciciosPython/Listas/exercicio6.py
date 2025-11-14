@@ -1,0 +1,16 @@
+medias = []
+
+for aluno in range (10):
+    soma = 0
+
+    for i in range (4):
+        notas = (float(input(f"Insira a nota {i + 1} do aluno {aluno+1}: ")))
+        soma += notas
+    media = soma / 4
+    medias.append(media)
+
+aprovado = 0
+for med in medias:
+    if med >= 7:
+        aprovado += 1
+print(f"Alunos com média maior que 7: {aprovado}")
